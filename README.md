@@ -5,6 +5,9 @@
 An AI and game-balance overhaul mod for **Dynasty Warriors 8: Empires** (Steam version).  
 With this mod installed, both allies and enemies will fight much more aggressively.
 
+Mods that run on the DLL side have been moved to a separate repository: https://github.com/overmase/dynasty-warriors-8-empires-mod
+This mod was created with 357E Editor and uses an .exe file, so it can be used together with the mod's DLL at the link provided.
+
 - **Steam Discussion:** https://steamcommunity.com/app/322520/discussions/0/563660860618320287/
 
 > [!WARNING]
