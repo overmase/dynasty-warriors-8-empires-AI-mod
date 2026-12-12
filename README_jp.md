@@ -5,6 +5,9 @@
 **真・三國無双7 Empires**（Steam版）向けのAI・ゲームバランス改変modです。  
 このmodを導入すると、味方・敵ともに非常に積極的に攻めるようになります。
 
+DLL側で動くmodは別々になりこちらに移行しました　https://github.com/overmase/dynasty-warriors-8-empires-mod
+357E Editorで作られたmodで.exeで使うため,リンク先にmodのDLLと一緒に併用できます
+
 - **Steamディスカッション:** https://steamcommunity.com/app/322520/discussions/0/563660860618320287/
 
 > [!WARNING]
